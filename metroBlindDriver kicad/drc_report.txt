@@ -1,7 +1,43 @@
 ** Drc report for metroBlindDriver.kicad_pcb **
-** Created on 2026-12-11T17:52:08+0100 **
+** Created on 2026-12-11T19:22:31+0100 **
 
-** Found 0 DRC violations **
+** Found 9 DRC violations **
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(60.0000 mm, 9.0000 mm): Segment on F.Silkscreen
+    @(57.5000 mm, 27.7700 mm): Arc of tr_3 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(57.5000 mm, 27.7700 mm): Arc of tr_3 on F.Silkscreen
+    @(60.0000 mm, 9.0000 mm): Segment on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(60.0000 mm, 9.0000 mm): Segment on F.Silkscreen
+    @(57.5000 mm, 17.7700 mm): Arc of tr_1 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(57.5000 mm, 17.7700 mm): Arc of tr_1 on F.Silkscreen
+    @(60.0000 mm, 9.0000 mm): Segment on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(53.5400 mm, 34.6300 mm): Segment of r_enable_signal1 on F.Silkscreen
+    @(60.0000 mm, 34.5000 mm): Segment on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(60.0800 mm, 34.6300 mm): Segment of r_enable_signal1 on F.Silkscreen
+    @(60.0000 mm, 34.5000 mm): Segment on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(60.0000 mm, 9.0000 mm): Segment on F.Silkscreen
+    @(53.5400 mm, 34.6300 mm): Segment of r_enable_signal1 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(60.0000 mm, 9.0000 mm): Segment on F.Silkscreen
+    @(60.0800 mm, 34.6300 mm): Segment of r_enable_signal1 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(56.8000 mm, 33.7000 mm): Reference field of r_enable_signal1
+    @(60.0000 mm, 9.0000 mm): Segment on F.Silkscreen
 
 ** Found 0 unconnected pads **
 
