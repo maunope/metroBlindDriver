@@ -5,8 +5,8 @@ Arduino_Nano,Arduino1,Arduino_Nano,1,Arduino Nano v3.x (mount on 2x15 female pin
 FB_LED,D1,LED_D3.0mm,1,3mm THT LED
 12V_IN,J1,"TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",1,2-pin 5.08mm screw terminal block (KF301 / Phoenix MKDS)
 220V_AC,J2,"TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",1,2-pin 5.08mm screw terminal block 250VAC rated (KF301 / Phoenix MKDS)
-BLIND_BOT,J3,PinHeader_1x06_P2.00mm_Vertical,1,6-pin 2.00mm vertical pin header (to blind DIN connector bottom row)
-BLIND_TOP,J4,PinHeader_1x06_P2.00mm_Vertical,1,6-pin 2.00mm vertical pin header (to blind DIN connector top row)
+BLIND_BOT,J3,JST_PH_B6B-PH-K_1x06_P2.00mm_Vertical,1,"6-pin 2.00mm JST-PH vertical connector (B6B-PH-K, to blind DIN bottom row)"
+BLIND_TOP,J4,JST_PH_B6B-PH-K_1x06_P2.00mm_Vertical,1,"6-pin 2.00mm JST-PH vertical connector (B6B-PH-K, to blind DIN top row)"
 SRD-05VDC,K1,Relay_SPST_SANYOU_SRD_Series_Form_A,1,5V SPST/SPDT 10A 250VAC Relay (Sanyou SRD / Songle SRD-05VDC-SL-C)
 MODE_STEP,SW1,SW_PUSH_6mm,1,6x6mm 4-pin THT tactile push button
 LM7805,U1,TO-220-3_Vertical,1,5V 1A Linear Regulator TO-220 (LM7805CV)

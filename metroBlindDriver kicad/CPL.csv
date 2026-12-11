@@ -5,8 +5,8 @@ CRO1,10uF,C_Disc_D5.1mm_W3.2mm_P5.00mm,32.575mm,44.575mm,Top,0.0
 D1,FB_LED,LED_D3.0mm,57.075mm,18.075mm,Top,0.0
 J1,12V_IN,"TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",9.075mm,51.575mm,Top,270.0
 J2,220V_AC,"TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",90.075mm,46.575mm,Top,270.0
-J3,BLIND_BOT,PinHeader_1x06_P2.00mm_Vertical,34.075mm,36.575mm,Top,90.0
-J4,BLIND_TOP,PinHeader_1x06_P2.00mm_Vertical,18.075mm,36.575mm,Top,90.0
+J3,BLIND_BOT,JST_PH_B6B-PH-K_1x06_P2.00mm_Vertical,33.075mm,36.575mm,Top,0.0
+J4,BLIND_TOP,JST_PH_B6B-PH-K_1x06_P2.00mm_Vertical,15.075mm,36.575mm,Top,0.0
 K1,SRD-05VDC,Relay_SPST_SANYOU_SRD_Series_Form_A,64.575mm,44.075mm,Top,0.0
 SW1,MODE_STEP,SW_PUSH_6mm,72.075mm,20.075mm,Top,0.0
 U1,LM7805,TO-220-3_Vertical,24.575mm,52.575mm,Top,0.0
