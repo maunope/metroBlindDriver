@@ -1,0 +1,17 @@
+Comment,Designator,Footprint,Quantity,Notes
+Arduino_Nano,Arduino1,Arduino_Nano,1,Arduino Nano v3.x (mount on 2x15 female pin headers)
+0.1uF,CRI1,C_Disc_D5.1mm_W3.2mm_P5.00mm,1,Ceramic disc capacitor 100nF 50V (5mm pitch)
+10uF,CRO1,C_Disc_D5.1mm_W3.2mm_P5.00mm,1,Electrolytic or ceramic capacitor 10uF >=16V (5mm pitch)
+FB_LED,D1,LED_D3.0mm,1,3mm THT LED
+12V_IN,J1,"TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",1,2-pin 5.08mm screw terminal block (KF301 / Phoenix MKDS)
+220V_AC,J2,"TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",1,2-pin 5.08mm screw terminal block 250VAC rated (KF301 / Phoenix MKDS)
+BLIND_BOT,J3,PinHeader_1x06_P2.00mm_Vertical,1,6-pin 2.00mm vertical pin header (to blind DIN connector bottom row)
+BLIND_TOP,J4,PinHeader_1x06_P2.00mm_Vertical,1,6-pin 2.00mm vertical pin header (to blind DIN connector top row)
+SRD-05VDC,K1,Relay_SPST_SANYOU_SRD_Series_Form_A,1,5V SPST/SPDT 10A 250VAC Relay (Sanyou SRD / Songle SRD-05VDC-SL-C)
+MODE_STEP,SW1,SW_PUSH_6mm,1,6x6mm 4-pin THT tactile push button
+LM7805,U1,TO-220-3_Vertical,1,5V 1A Linear Regulator TO-220 (LM7805CV)
+1k,"led1, pd_sw_1, r_run_signal1",R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,3,1/4W Axial THT resistor 1k ohm
+100k,pd_any_on1,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,1,1/4W Axial THT resistor 100k ohm
+47R,r_enable_signal1,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,1,1/4W Axial THT resistor 47 ohm
+S8050,tr_1,TO-92_Inline,1,NPN Transistor TO-92 (E-B-C pinout)
+S8550,tr_3,TO-92_Inline,1,PNP Transistor TO-92 (E-B-C pinout)

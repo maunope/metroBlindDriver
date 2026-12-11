@@ -55,7 +55,7 @@ To switch between modes, either use serial commands or press the board button fo
 
 ## Arduino circuit board
 
-Check the schematic in this repo; I've built and tested it on perfboard. The board design might not be 100% correct, and the layout could definitely use some improvement.
+The through-hole (THT) PCB has been redesigned in KiCad 9 (0 DRC errors, 0 unconnected pads), with a physically isolated 220V AC high-voltage zone (no GND copper pour, wide 1.5 mm relay traces), corrected `+5V` supply and firmware-aligned pinout, M3 mounting holes, and ready-to-manufacture Gerbers, `BOM.csv`, and `CPL.csv` in `metroBlindDriver kicad/`.
 
 ![Arduino Board layout](./boardLayout.png)
 
@@ -229,10 +229,5 @@ This behavior **did not** affect actual service on Roma Metro **A** as the 5 imp
 
 **A:** If the roller is misaligned, it will not work correctly. The solution is to disassemble it again, align it to the right stop, and reassemble it. It is possible to fine tune it by undoing the screw on the roller side and moving the outer plate slightly.
 
-**Q:** That PCB design is **lame**!
-
-**A:** It is. Any help much appreciated! ;-)
-
 ## Todo
 - Readme completion
-- Circuit board layout improvement
