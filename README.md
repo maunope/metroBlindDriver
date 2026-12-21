@@ -231,3 +231,20 @@ This behavior **did not** affect actual service on Roma Metro **A** as the 5 imp
 
 ## Todo
 - Readme completion
+
+## Technical & Safety Disclaimer
+
+> **DANGER — HIGH VOLTAGE (220–230V AC MAINS) — Educational & Amateur Documentation Only**
+>
+> - **Design documentation provided "AS IS"**: All firmware, schematics, PCB layouts, Gerber files, and BOM/CPL files in this repository are provided strictly "AS IS" for educational and experimental purposes. They do **not** constitute a certified commercial product (no CE, LVD, EMC, UL, or RoHS certification).
+> - **Builder responsibility**: Anyone who manufactures, assembles, wires, or operates this hardware assumes **sole and full responsibility** for electrical safety, mains insulation, compliance with local electrical codes and regulations (including LVD/EMC/RoHS), and any risk of electric shock, fire, or property damage.
+> - **Electrical warnings**:
+>   - **Low-voltage input (`J1`)**: Max **12V DC**, powered exclusively from a certified, double-insulated (**Class II**) external power supply isolated from 230V AC mains, protected with an appropriate fuse.
+>   - **Mains relay circuit (`J2` / `K1`)**: Switches **220–230V AC** (max rated load limited by relay and 2.5mm traces). Always install an appropriately rated **mains fuse** on the live (`L`) feed, enclose the PCB inside an insulated housing, never touch the board while powered, and connect the vintage metal blind chassis to **protective earth (PE)**.
+
+## License
+
+This repository uses separate open-source licenses for firmware and hardware:
+
+- **Firmware / Software** (`metroBlindDriver.ino`): licensed under the **MIT License** — see [LICENSE-SOFTWARE](LICENSE-SOFTWARE) (and [LICENSE](LICENSE)).
+- **Hardware** (`metroBlindDriver kicad/`, `metroBlinDriver blind board/` — schematics, PCBs, Gerbers, BOM/CPL): licensed under the **CERN Open Hardware Licence Version 2 - Permissive (CERN-OHL-P v2)** — see [LICENSE-HARDWARE](LICENSE-HARDWARE).
